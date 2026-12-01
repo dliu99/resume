@@ -1,7 +1,7 @@
 # Resume
 
-Typst source for my resume ([basic-resume](https://typst.app/universe/package/basic-resume) template), synced from Obsidian. A GitHub Action rebuilds the PDF and preview on every change to `resume.typ`.
+My resume written in typst
 
-**[Download PDF](resume.pdf)**
+**[Download pdf](resume.pdf)**
 
 [![Resume preview](preview-1.png)](resume.pdf)
