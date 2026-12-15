@@ -34,7 +34,7 @@
 == Work Experience
 
 #work(
-  company: "Caddy (YC F25)",
+  company: link("https://caddy.app")[Caddy (YC F25)],
   title: "Software Engineering Intern",
   location: "New York, NY",
   dates: "Summer 2026",
@@ -47,7 +47,7 @@
 == Projects
 
 #project(
-  role: "Marks (app)",
+  role: "Marks",
   name: "React Native (Expo), TypeScript",
   url: "marks.cx",
   dates: dates-helper(start-date: "Dec 2025", end-date: "Nov 2026"),
@@ -99,7 +99,7 @@
 == Leadership
 
 #work(
-  company: "Stang Hacks",
+  company: link("https://stanghacks.com")[Stang Hacks],
   title: "Founder/Lead Director",
   location: "Danville, CA",
   dates: dates-helper(start-date: "May 2025", end-date: "March 2026"),
