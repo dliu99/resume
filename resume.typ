@@ -39,9 +39,9 @@
   location: "New York, NY",
   dates: "Summer 2026",
 )
-- Rebuilt the core agent runtime, replacing Claude Agent SDK and reducing time to first token by ~60%.
+- Rebuilt the core agent runtime, replacing Claude Agent SDK and reducing time to first token by \~60%.
 - Architected a persistent agent memory system with nightly consolidation of Gmail and conversation history.
-- Developed a skills framework for persistent user data and multi-step agent workflows.
+- Developed a skills framework for multi-step agent workflows involving user data (i.e.: fitness or calorie tracking).
 - Built evaluation tooling for automated improvement on agent traces.
 - Shipped native Swift iMessage app and other multimodal agent interfaces.
 
@@ -58,7 +58,7 @@
 
 #project(
   role: "Valet (robotic arm)",
-  name: "TypeScript, Tinker",
+  name: "TypeScript",
   dates: "Dec 2026",
   url: "github.com/dliu99/valet"
 )
@@ -83,7 +83,7 @@
 #project(
   role: "Haggle",
   name: "Claude 4 Sonnet, E2B Computer Use",
-  dates: "June 2026",
+  dates: "June 2025",
 )
 - 1st/175 teams and *\$2,000* grand prize at the Lindy x E2B x Anthropic Agents Hackathon.
 - Built an agent that negotiates lowball offers with sellers on Facebook Marketplace based on their LinkedIn job title.
