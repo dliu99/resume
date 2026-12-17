@@ -39,10 +39,11 @@
   location: "New York, NY",
   dates: "Summer 2026",
 )
-- Created the agent's personalization layer, including document-based memory with nightly "dreaming" over Gmail + conversation history, plus a skills framework for long-running user data and workflows (i.e.: storing past workouts, calorie logging, historical prices).
-- Designed consumer-facing features like the full iMessage app in Swift (a mini app library, for use cases like fitness or calorie tracking), image carousels, and app-specific integrations.
-- Rebuilt the core agent stack, replacing Claude Agent SDK and cutting time to first token by \~60%.
-- Shipped eval CLI tooling for automated improvement on agent traces.
+- Rebuilt the core agent runtime, replacing Claude Agent SDK and reducing time to first token by ~60%.
+- Architected a persistent agent memory system with nightly consolidation of Gmail and conversation history.
+- Developed a skills framework for persistent user data and multi-step agent workflows.
+- Built evaluation tooling for automated improvement on agent traces.
+- Shipped native Swift iMessage app and other multimodal agent interfaces.
 
 == Projects
 
@@ -61,8 +62,8 @@
   dates: "Dec 2026",
   url: "github.com/dliu99/valet"
 )
-- Built a SO-101 robotic arm and an LLM code-as-policy harness, where a local LLM writes control code and a decision/System One model judges how to complete a task.
-- Developing post-training RL pipeline to improve performance on local (\~4B) models.
+- Built a robotic manipulation system on the SO-101, integrating VLMs, decision models, and wrist-camera feedback.
+- Implemented MuJoCo simulation for automated task evaluation and improvement.
 
 #project(
   role: "Exalt Reader",
